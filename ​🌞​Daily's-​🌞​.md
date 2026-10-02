@@ -6,11 +6,12 @@
 
 ---
 
-## 📅 Objetivos del 01/10
+## 📅 Objetivos del 02/10
 
-- [ ] Estructura de carpetas
-- [ ] User stories y tareas
-- [ ] User stories y tareas
+- [ ] Estructura de carpetas (eva)
+- [ ] User stories y tareas (nayeli y elena)
+- [ ] Diagrama E-R (Ivanna)
+- [ ] Crear tablas workbench ()
 
 | Fecha | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Hay algún impedimento? |
 |---|---|---|---|
