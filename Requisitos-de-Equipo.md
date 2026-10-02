@@ -37,6 +37,13 @@ Todas las integrantes del equipo son **desarrolladoras**. Además, algunas tiene
 
 ---
 
+## STACK
+**Backend:** FastAPI· DB: WorkBench · Auth: JWT · Tests: Pytest · Docs: Swagger · Probar endpoints: Postman
+
+**Frontend:** Streamlit
+
+---
+
 ## 🌐 Idioma
 
 | Elemento | Idioma |
