@@ -8,10 +8,10 @@
 
 ## 📅 Objetivos del 02/10
 
-- [ ] Estructura de carpetas (eva)
-- [ ] User stories y tareas (nayeli y elena)
-- [ ] Diagrama E-R (Ivanna)
-- [ ] Crear tablas workbench ()
+- [x] Estructura de carpetas (eva)
+- [x] User stories y tareas (nayeli y elena)
+- [x] Diagrama E-R (Ivanna)
+- [x] Crear tablas workbench ()
 
 | Fecha | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Hay algún impedimento? |
 |---|---|---|---|
