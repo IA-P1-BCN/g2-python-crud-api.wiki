@@ -17,4 +17,4 @@
 |---|---|---|---|
 | 02/10 | Conocernos, crear repo, brainstorming, leer documentación | decidir proyecto, crear tareas y user stories, crear estructura de carpetas, diagrama E-R, modelos, crear tablas  | nayeli: me desconecto antes, 14:15  | |
 | 05/10 | en casa por lluvias torrenciales | Reorganizar backlog, sdd spec-driven-development, crear archivo agents.md,   | citas médicas, situación de emergencia metereológica |  |
-| 06/10 |  |  |  |  |
+| 06/10 | Tareas con interfaz web - Actualización memoria del proyecto - Subido en Moodle docs (Repo-Github Remoto-Wiki-Memoria) - Reorganización de tareas y realización de tareas backend - Lectura Memoria - Creación de dos ramas (Docs y AdminMembers)  | Reasignación de tareas - Cierre de tareas en dev - Inicio test de tareas - Continuación de tareas | Impedimentos: Pequeñas ausencias justificadas |  |
