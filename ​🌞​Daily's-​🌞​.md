@@ -22,3 +22,4 @@
 | 08/10 | Cada uno hizo sus tareas | Pedro ha hecho un PR, los demás seguimos con tareas, reunión con la clienta, y visita coach de Lola| hay muchas tareas :-) , el Opencode de Nayeli va lento. |  |
 | 09/10 | PR de frontend con tokens con errores,  reasignación de tareas, tareas de backend| PR de frontend con tokens y estructura de carpetas, seguir con las tareas de front, seguir con tareas de backend | Clase larga, desayuno tarde |  |
 | 13/10 |Tareas en proceso |  Accesibilidad de contraseña - Nuevas tareas planificadas Sprint 2 - Chequeo del Readme.md | Clase |  |
+| 14/10 |Tareas,  Readme | Refresh Tokens en BK, resumen del sprint 1, seguir haciendo tareas, spec driven para sprint 2 Reunión con Alex| ninguno |  |
