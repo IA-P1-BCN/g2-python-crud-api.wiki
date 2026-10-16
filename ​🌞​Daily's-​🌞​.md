@@ -24,3 +24,5 @@
 | 13/10 |Tareas en proceso |  Accesibilidad de contraseña - Nuevas tareas planificadas Sprint 2 - Chequeo del Readme.md | Clase |  |
 | 14/10 |Tareas,  Readme | Refresh Tokens en BK, resumen del sprint 1, seguir haciendo tareas, spec driven para sprint 2 Reunión con Alex| ninguno |  |
 | 15/10 |Tareas, conexión de parte de front con backend, visita de la cliente (profe) | Tareas del sprint 2, Readme (actualizar)| ninguno |  |
+| 16/10 |Tareas general, maquetación estilo, recuperación de contraseña | Desarrollo despliegue backend | Pedro: Salida a medico 11:00  |  |
+| 19/10 | ¿Qué hice ayer? | ¿Qué haré hoy? | ¿Hay algún impedimento? |
